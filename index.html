@@ -10,23 +10,14 @@
 <meta name="description" content="HGM Games is an independent game developer creating original games. Explore Warbound 1 and download the demo.">
 
 <style>
-/* ==============================
-   HGM GAMES - WEBSITE DESIGN
-   Industrial / Early 2000s Style
-================================= */
-
 :root {
     --background: #080808;
     --surface: #111111;
     --surface-light: #1a1a1a;
-    --surface-metal: #252525;
-
     --accent: #d94a25;
     --accent-dark: #8d2c17;
-
     --text: #e5e5e5;
     --muted: #999999;
-
     --border: #333333;
 }
 
@@ -58,9 +49,7 @@ a {
     margin: auto;
 }
 
-/* ==============================
-   HEADER
-================================= */
+/* HEADER */
 
 header {
     background: #050505;
@@ -112,19 +101,14 @@ header {
     background: var(--accent-dark);
 }
 
-/* ==============================
-   HERO
-================================= */
+/* HERO */
 
 .hero {
     position: relative;
     overflow: hidden;
-
     min-height: 540px;
-
     display: flex;
     align-items: center;
-
     border-bottom: 1px solid var(--border);
 
     background:
@@ -144,7 +128,6 @@ header {
 
 .hero::after {
     content: "";
-
     position: absolute;
     inset: 0;
 
@@ -162,32 +145,25 @@ header {
 .hero-content {
     position: relative;
     z-index: 1;
-
     padding: 85px 0;
-
     max-width: 850px;
 }
 
 .hero-label {
     display: inline-block;
-
     color: var(--accent);
-
     font-size: 12px;
     font-weight: bold;
     letter-spacing: 4px;
     text-transform: uppercase;
-
     margin-bottom: 20px;
 }
 
 .hero h1 {
     font-size: clamp(38px, 6vw, 76px);
     line-height: 1.05;
-
     text-transform: uppercase;
     letter-spacing: -2px;
-
     margin-bottom: 25px;
 }
 
@@ -197,11 +173,8 @@ header {
 
 .hero-description {
     color: #aaaaaa;
-
     font-size: 17px;
-
     max-width: 650px;
-
     margin-bottom: 35px;
 }
 
@@ -211,25 +184,18 @@ header {
     gap: 15px;
 }
 
-/* ==============================
-   BUTTONS
-================================= */
+/* BUTTONS */
 
 .button {
     display: inline-block;
-
     padding: 14px 25px;
-
     background: var(--accent);
     color: white;
-
     border: 1px solid var(--accent);
-
     font-size: 12px;
     font-weight: bold;
     letter-spacing: 2px;
     text-transform: uppercase;
-
     transition: 0.2s;
 }
 
@@ -250,9 +216,7 @@ header {
     color: white;
 }
 
-/* ==============================
-   SECTION HEADINGS
-================================= */
+/* SECTION HEADINGS */
 
 section {
     padding: 85px 0;
@@ -264,12 +228,10 @@ section {
 
 .section-heading .small-heading {
     color: var(--accent);
-
     font-size: 11px;
     font-weight: bold;
     letter-spacing: 4px;
     text-transform: uppercase;
-
     margin-bottom: 10px;
 }
 
@@ -277,7 +239,6 @@ section {
     font-size: clamp(28px, 4vw, 40px);
     text-transform: uppercase;
     line-height: 1.2;
-
     border-left: 4px solid var(--accent);
     padding-left: 18px;
 }
@@ -287,9 +248,7 @@ section {
     margin-top: 15px;
 }
 
-/* ==============================
-   FEATURED GAME
-================================= */
+/* FEATURED GAME */
 
 .featured-game {
     background: #0b0b0b;
@@ -298,82 +257,33 @@ section {
 .game-panel {
     display: grid;
     grid-template-columns: 1.15fr 1fr;
-
     border: 1px solid var(--border);
     background: var(--surface);
-
     overflow: hidden;
 }
 
+/* ACTUAL WARBOUND BANNER IMAGE */
+
 .game-art {
     min-height: 400px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
     position: relative;
-
-    background:
-        radial-gradient(
-            ellipse at center,
-            rgba(140, 48, 24, 0.18),
-            transparent 70%
-        ),
-        repeating-linear-gradient(
-            135deg,
-            #202020 0px,
-            #202020 3px,
-            #141414 3px,
-            #141414 8px
-        );
-
+    overflow: hidden;
+    background: #111111;
     border-right: 1px solid var(--border);
 }
 
-.game-art::before {
-    content: "";
-
+.game-art img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
     position: absolute;
-    inset: 20px;
-
-    border: 1px solid rgba(217, 74, 37, 0.25);
+    inset: 0;
+    object-fit: cover;
+    object-position: center;
 }
 
-.game-art-title {
-    text-align: center;
-    position: relative;
-    z-index: 1;
-}
-
-.game-art-title .warbound {
-    color: #dddddd;
-
-    font-size: clamp(30px, 5vw, 55px);
-    font-weight: 900;
-    letter-spacing: 5px;
-
-    text-shadow: 3px 3px #000;
-}
-
-.game-art-title .number {
-    color: var(--accent);
-
-    font-size: 70px;
-    font-weight: 900;
-
-    line-height: 1;
-}
-
-.game-art-title .subtitle {
-    color: #888888;
-
-    font-size: 11px;
-    letter-spacing: 6px;
-    text-transform: uppercase;
-
-    margin-top: 15px;
-}
+/* GAME DETAILS */
 
 .game-details {
     padding: 45px;
@@ -381,31 +291,25 @@ section {
 
 .game-status {
     display: inline-block;
-
     color: var(--accent);
     border: 1px solid var(--accent-dark);
-
     padding: 5px 12px;
-
     font-size: 10px;
     font-weight: bold;
     letter-spacing: 2px;
     text-transform: uppercase;
-
     margin-bottom: 20px;
 }
 
 .game-details h3 {
     font-size: 32px;
     text-transform: uppercase;
-
     margin-bottom: 15px;
 }
 
 .game-details p {
     color: #aaaaaa;
     font-size: 15px;
-
     margin-bottom: 20px;
 }
 
@@ -413,18 +317,14 @@ section {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-
     margin: 25px 0;
 }
 
 .game-tags span {
     background: #222222;
     border: 1px solid #383838;
-
     color: #aaaaaa;
-
     padding: 6px 10px;
-
     font-size: 10px;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -434,18 +334,15 @@ section {
     margin-top: 10px;
 }
 
-/* ==============================
-   DOWNLOAD SECTION
-================================= */
+/* DOWNLOAD SECTION */
 
 .download-section {
-    background:
-        linear-gradient(
-            90deg,
-            #111111,
-            #181818,
-            #111111
-        );
+    background: linear-gradient(
+        90deg,
+        #111111,
+        #181818,
+        #111111
+    );
 
     border-top: 1px solid var(--border);
     border-bottom: 1px solid var(--border);
@@ -455,11 +352,8 @@ section {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     gap: 35px;
-
     padding: 40px;
-
     background: #0b0b0b;
     border: 1px solid #333333;
 }
@@ -471,7 +365,6 @@ section {
 .download-text h2 {
     font-size: 30px;
     text-transform: uppercase;
-
     margin-bottom: 15px;
 }
 
@@ -480,9 +373,7 @@ section {
     font-size: 15px;
 }
 
-/* ==============================
-   ABOUT
-================================= */
+/* ABOUT */
 
 .about {
     background: #090909;
@@ -495,7 +386,6 @@ section {
 .about-content h2 {
     font-size: 36px;
     text-transform: uppercase;
-
     margin-bottom: 25px;
 }
 
@@ -506,19 +396,14 @@ section {
 .about-content p {
     color: #aaaaaa;
     font-size: 16px;
-
     margin-bottom: 20px;
 }
 
-/* ==============================
-   FOOTER
-================================= */
+/* FOOTER */
 
 footer {
     background: #050505;
-
     border-top: 2px solid var(--accent-dark);
-
     padding: 35px 0;
 }
 
@@ -526,7 +411,6 @@ footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     gap: 20px;
     flex-wrap: wrap;
 }
@@ -544,7 +428,6 @@ footer {
 
 .back-to-top {
     color: #999999;
-
     font-size: 11px;
     font-weight: bold;
     letter-spacing: 2px;
@@ -555,12 +438,9 @@ footer {
     color: var(--accent);
 }
 
-/* ==============================
-   MOBILE
-================================= */
+/* MOBILE */
 
 @media (max-width: 800px) {
-
     .header-content {
         flex-direction: column;
         padding: 20px 0;
@@ -590,6 +470,10 @@ footer {
         border-bottom: 1px solid var(--border);
     }
 
+    .game-art img {
+        min-height: 270px;
+    }
+
     .game-details {
         padding: 30px;
     }
@@ -597,7 +481,6 @@ footer {
     .download-panel {
         flex-direction: column;
         align-items: flex-start;
-
         padding: 30px;
     }
 
@@ -607,7 +490,6 @@ footer {
 }
 
 @media (max-width: 450px) {
-
     .navigation {
         gap: 14px;
     }
@@ -650,7 +532,7 @@ footer {
         <a href="#home">
             <img
                 src="assets/hgm-logo.webp"
-                alt="HGM Games"
+                alt="HGM Games Logo"
                 class="logo"
             >
         </a>
@@ -669,117 +551,161 @@ footer {
     </div>
 </header>
 
-<!-- HERO -->
+<!-- MAIN CONTENT -->
 
 <main>
 
-<section class="hero" id="home">
+    <!-- HERO -->
 
-    <div class="container hero-content">
+    <section class="hero" id="home">
 
-        <div class="hero-label">
-            Independent Games. Original Ideas.
-        </div>
+        <div class="container hero-content">
 
-        <h1>
-            Independent Games.<br>
-            <span>Original Ideas.</span>
-        </h1>
-
-        <p class="hero-description">
-            HGM Games is an independent game development studio
-            creating original games with a focus on gameplay,
-            atmosphere, and memorable experiences.
-        </p>
-
-        <div class="hero-buttons">
-
-            <a href="#games" class="button">
-                Explore Warbound 1
-            </a>
-
-            <a href="#about" class="button button-outline">
-                About HGM Games
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- FEATURED GAME -->
-
-<section class="featured-game" id="games">
-
-    <div class="container">
-
-        <div class="section-heading">
-
-            <div class="small-heading">
-                Current Project
+            <div class="hero-label">
+                Independent Games. Original Ideas.
             </div>
 
-            <h2>Featured Game</h2>
+            <h1>
+                Independent Games.<br>
+                <span>Original Ideas.</span>
+            </h1>
 
-            <p>
-                Discover the current project from HGM Games.
+            <p class="hero-description">
+                HGM Games is an independent game development studio
+                creating original games with a focus on gameplay,
+                atmosphere, and memorable experiences.
             </p>
 
+            <div class="hero-buttons">
+
+                <a href="#games" class="button">
+                    Explore Warbound 1
+                </a>
+
+                <a href="#about" class="button button-outline">
+                    About HGM Games
+                </a>
+
+            </div>
+
         </div>
 
-        <div class="game-panel">
+    </section>
 
-            <div class="game-art">
+    <!-- FEATURED GAME -->
 
-                <div class="game-art-title">
+    <section class="featured-game" id="games">
 
-                    <div class="warbound">
-                        WARBOUND
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="small-heading">
+                    Current Project
+                </div>
+
+                <h2>Featured Game</h2>
+
+                <p>
+                    Discover the current project from HGM Games.
+                </p>
+
+            </div>
+
+            <div class="game-panel">
+
+                <!-- WARBOUND BANNER -->
+
+                <div class="game-art">
+
+                    <img
+                        src="assets/warbound-banner.webp"
+                        alt="Warbound 1 military game banner showing a snowy military installation, watchtower, helicopters, and the Warbound title"
+                    >
+
+                </div>
+
+                <!-- GAME DESCRIPTION -->
+
+                <div class="game-details">
+
+                    <div class="game-status">
+                        In Development
                     </div>
 
-                    <div class="number">
-                        1
+                    <h3>Warbound 1</h3>
+
+                    <p>
+                        Warbound 1 is a military action game featuring
+                        combat missions, battlefield operations, and a
+                        campaign following soldiers in the field.
+                    </p>
+
+                    <p>
+                        Built as an independent project, Warbound 1
+                        focuses on straightforward gameplay, mission-based
+                        action, and a grounded military atmosphere.
+                    </p>
+
+                    <div class="game-tags">
+
+                        <span>Military Action</span>
+                        <span>Campaign</span>
+                        <span>Mission Based</span>
+                        <span>Indie Development</span>
+
                     </div>
 
-                    <div class="subtitle">
-                        Military Action
-                    </div>
+                    <a href="#downloads" class="button">
+                        Download Demo
+                    </a>
 
                 </div>
 
             </div>
 
-            <div class="game-details">
+        </div>
 
-                <div class="game-status">
-                    In Development
+    </section>
+
+    <!-- DOWNLOADS -->
+
+    <section class="download-section" id="downloads">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="small-heading">
+                    Playable Releases
                 </div>
 
-                <h3>Warbound 1</h3>
+                <h2>Downloads</h2>
 
                 <p>
-                    Warbound 1 is a military action game featuring
-                    combat missions, battlefield operations, and a
-                    campaign following soldiers in the field.
+                    Get your hands on the latest playable release.
                 </p>
 
-                <p>
-                    Built as an independent project, Warbound 1
-                    focuses on straightforward gameplay, mission-based
-                    action, and a grounded military atmosphere.
-                </p>
+            </div>
 
-                <div class="game-tags">
+            <div class="download-panel">
 
-                    <span>Military Action</span>
-                    <span>Campaign</span>
-                    <span>Mission Based</span>
-                    <span>Indie Development</span>
+                <div class="download-text">
+
+                    <h2>Warbound 1 Demo</h2>
+
+                    <p>
+                        Experience an early look at Warbound 1.
+                        Download the demo and try the game for yourself.
+                    </p>
 
                 </div>
 
-                <a href="#downloads" class="button">
+                <a
+                    href="downloads/Warbound1-Demo.zip"
+                    class="button"
+                    download
+                >
                     Download Demo
                 </a>
 
@@ -787,94 +713,45 @@ footer {
 
         </div>
 
-    </div>
+    </section>
 
-</section>
+    <!-- ABOUT -->
 
-<!-- DOWNLOADS -->
+    <section class="about" id="about">
 
-<section class="download-section" id="downloads">
+        <div class="container about-content">
 
-    <div class="container">
+            <div class="section-heading">
 
-        <div class="section-heading">
+                <div class="small-heading">
+                    Behind the Games
+                </div>
 
-            <div class="small-heading">
-                Playable Releases
+                <h2>About <span>HGM Games</span></h2>
+
             </div>
 
-            <h2>Downloads</h2>
+            <p>
+                HGM Games is an independent game development studio
+                operated by a solo developer. I create my games,
+                develop their mechanics, and build their worlds
+                independently.
+            </p>
 
             <p>
-                Get your hands on the latest playable release.
+                My goal is to create games that are enjoyable to play
+                and memorable to experience. I want my projects to
+                reflect my own ideas, interests, and creative direction.
+            </p>
+
+            <p>
+                This website is where I share my games, development
+                progress, and playable releases.
             </p>
 
         </div>
 
-        <div class="download-panel">
-
-            <div class="download-text">
-
-                <h2>Warbound 1 Demo</h2>
-
-                <p>
-                    Experience an early look at Warbound 1.
-                    Download the demo and try the game for yourself.
-                </p>
-
-            </div>
-
-            <a
-                href="downloads/Warbound1-Demo.zip"
-                class="button"
-                download
-            >
-                Download Demo
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ABOUT -->
-
-<section class="about" id="about">
-
-    <div class="container about-content">
-
-        <div class="section-heading">
-
-            <div class="small-heading">
-                Behind the Games
-            </div>
-
-            <h2>About <span>HGM Games</span></h2>
-
-        </div>
-
-        <p>
-            HGM Games is an independent game development studio
-            operated by a solo developer. I create my games,
-            develop their mechanics, and build their worlds
-            independently.
-        </p>
-
-        <p>
-            My goal is to create games that are enjoyable to play
-            and memorable to experience. I want my projects to
-            reflect my own ideas, interests, and creative direction.
-        </p>
-
-        <p>
-            This website is where I share my games, development
-            progress, and playable releases.
-        </p>
-
-    </div>
-
-</section>
+    </section>
 
 </main>
 
