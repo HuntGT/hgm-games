@@ -1,370 +1,74 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HGM Games | Independent Game Developer</title>
-
-    <meta name="description" content="HGM Games is an independent game development studio creating original games by Hunt.">
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            background: #0a0a0a;
-            color: #e0e0e0;
-            font-family: Arial, Helvetica, sans-serif;
-            line-height: 1.6;
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        header {
-            background: #111;
-            border-bottom: 2px solid #c83d20;
-            padding: 18px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 20px;
-        }
-
-        .logo {
-            width: 190px;
-            max-width: 100%;
-            height: auto;
-        }
-
-        nav {
-            display: flex;
-            gap: 25px;
-            flex-wrap: wrap;
-        }
-
-        nav a {
-            color: #aaa;
-            font-size: 13px;
-            font-weight: bold;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            transition: color 0.2s;
-        }
-
-        nav a:hover {
-            color: #e04a29;
-        }
-
-        .hero {
-            text-align: center;
-            padding: 90px 20px 75px;
-            background:
-                radial-gradient(ellipse at center, #252525 0%, #111 55%, #080808 100%);
-            border-bottom: 1px solid #292929;
-        }
-
-        .hero h1 {
-            font-size: clamp(36px, 6vw, 64px);
-            color: #fff;
-            text-transform: uppercase;
-            letter-spacing: 4px;
-            line-height: 1.2;
-            margin-bottom: 18px;
-        }
-
-        .hero h1 span {
-            color: #d94324;
-        }
-
-        .hero p {
-            color: #aaa;
-            font-size: 17px;
-            max-width: 650px;
-            margin: 0 auto 30px;
-        }
-
-        .button {
-            display: inline-block;
-            padding: 13px 28px;
-            background: #c83d20;
-            color: white;
-            font-weight: bold;
-            text-transform: uppercase;
-            font-size: 13px;
-            letter-spacing: 1px;
-            border: 1px solid #e04a29;
-            transition: 0.2s;
-        }
-
-        .button:hover {
-            background: #e04a29;
-            transform: translateY(-2px);
-        }
-
-        .button.secondary {
-            background: transparent;
-            border: 1px solid #555;
-            color: #ccc;
-        }
-
-        .button.secondary:hover {
-            background: #222;
-            border-color: #888;
-        }
-
-        section {
-            padding: 70px 8%;
-        }
-
-        .section-title {
-            font-size: 28px;
-            color: #fff;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            margin-bottom: 30px;
-            border-left: 4px solid #c83d20;
-            padding-left: 15px;
-        }
-
-        .about {
-            max-width: 900px;
-            margin: auto;
-        }
-
-        .about p {
-            color: #aaa;
-            margin-bottom: 18px;
-            font-size: 16px;
-        }
-
-        .game {
-            background: #111;
-            border: 1px solid #303030;
-            max-width: 1050px;
-            margin: auto;
-        }
-
-        .game-banner {
-            width: 100%;
-            display: block;
-            height: auto;
-            object-fit: cover;
-        }
-
-        .game-info {
-            padding: 35px;
-        }
-
-        .game-info h3 {
-            font-size: 30px;
-            color: #fff;
-            text-transform: uppercase;
-            margin-bottom: 12px;
-        }
-
-        .game-info p {
-            color: #aaa;
-            margin-bottom: 22px;
-            max-width: 750px;
-        }
-
-        .status {
-            display: inline-block;
-            background: #292929;
-            color: #d94324;
-            padding: 5px 12px;
-            font-size: 11px;
-            font-weight: bold;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 18px;
-        }
-
-        .download-note {
-            font-size: 13px;
-            color: #777;
-            margin-top: 15px;
-        }
-
-        .contact {
-            text-align: center;
-            background: #111;
-            border-top: 1px solid #292929;
-        }
-
-        .contact p {
-            color: #aaa;
-            margin-bottom: 25px;
-        }
-
-        footer {
-            background: #050505;
-            border-top: 2px solid #c83d20;
-            padding: 25px 8%;
-            text-align: center;
-            color: #666;
-            font-size: 12px;
-        }
-
-        footer strong {
-            color: #999;
-        }
-
-        @media (max-width: 650px) {
-            header {
-                justify-content: center;
-                text-align: center;
-            }
-
-            nav {
-                justify-content: center;
-            }
-
-            .hero {
-                padding: 65px 20px;
-            }
-
-            section {
-                padding: 50px 6%;
-            }
-
-            .game-info {
-                padding: 25px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HGM Games | Home of Vilebox</title>
+<meta name="description" content="HGM Games is a solo indie studio. Home of Vilebox, a sandbox game.">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-
 <header>
-    <a href="#">
-        <img src="assets/hgm-logo.webp" alt="HGM Games Logo" class="logo">
-    </a>
-
-    <nav>
-        <a href="#about">About</a>
-        <a href="#games">Games</a>
-        <a href="#contact">Contact</a>
-    </nav>
+  <a href="#top"><img src="assets/hgm-logo.webp" alt="HGM Games"></a>
+  <nav><a href="#trailer">Trailer</a><a href="#screenshots">Screenshots</a><a href="#vilebox">Vilebox</a><a href="#updates">Updates</a><a href="#about">About</a><a href="https://hgm-games.itch.io/vilebox-demo" target="_blank" rel="noopener">Play demo</a></nav>
 </header>
+<main id="top">
+  <section class="hero">
+    <p class="tag">Free demo</p>
+    <h1>VILEBOX</h1>
+    <p class="lead">A first-person physics sandbox with no missions. Spawn people, tanks and props, and see what happens.</p>
+    <a class="button" href="https://hgm-games.itch.io/vilebox-demo" target="_blank" rel="noopener">Play the free demo</a>
+    <p class="note">Plays in your browser. Keyboard and mouse needed. Violence and gore: recommended 16+.</p>
+  </section>
 
-<main>
+  <section id="trailer">
+    <h2>Demo trailer</h2>
+    <video controls preload="metadata" poster="assets/poster.webp" playsinline>
+      <source src="assets/vilebox-trailer.mp4" type="video/mp4">
+      <a href="assets/vilebox-trailer.mp4">Watch the trailer</a>
+    </video>
+  </section>
 
-    <div class="hero">
-        <h1>Independent Games.<br><span>Original Ideas.</span></h1>
+  <section id="screenshots">
+    <h2>Screenshots</h2>
+    <div class="gallery"><a href="assets/factory.webp"><img src="assets/factory.webp" alt="Firing a gatling gun at a squad in the old factory" width="1280" height="720" loading="lazy"></a><a href="assets/goose.webp"><img src="assets/goose.webp" alt="A goose and a balloon-lifted soldier in the Backrooms" width="1280" height="720" loading="lazy"></a><a href="assets/explosion.webp"><img src="assets/explosion.webp" alt="Explosions scattering a crowd" width="1280" height="720" loading="lazy"></a><a href="assets/avatar.webp"><img src="assets/avatar.webp" alt="The avatar customisation screen" width="1280" height="720" loading="lazy"></a><a href="assets/fridge.webp"><img src="assets/fridge.webp" alt="A hidden fridge on a rooftop" width="1280" height="720" loading="lazy"></a><a href="assets/backrooms.webp"><img src="assets/backrooms.webp" alt="A corridor in the Backrooms" width="1280" height="720" loading="lazy"></a></div>
+  </section>
 
-        <p>
-            Welcome to HGM Games, an independent game development studio
-            focused on creating original experiences, one project at a time.
-        </p>
-
-        <a href="#games" class="button">Explore My Games</a>
+  <section id="vilebox">
+    <h2>In the demo</h2>
+    <div class="grid">
+      <article><h3>6 maps</h3><p>From an open yard to an old factory and the Backrooms.</p></article>
+      <article><h3>20 weapons and tools</h3><p>A gatling gun, a leaf blower, a live goose, a very large spork and more.</p></article>
+      <article><h3>Multiplayer</h3><p>Up to 10 players, with chat and optional voice.</p></article>
+      <article><h3>Chaos</h3><p>Drivable tanks, ragdolls, explosions and the Weld Gun.</p></article>
+      <article><h3>Your avatar</h3><p>Customise how you look.</p></article>
+      <article><h3>Fridges</h3><p>Every map hides one.</p></article>
     </div>
+    <h2 class="sub">Planned for the full free version, spring 2027</h2>
+    <ul class="planned"><li>15 stock maps</li><li>Creations tab</li><li>Electronics</li><li>Achievements</li></ul>
+    <p class="cta"><a class="button" href="https://hgm-games.itch.io/vilebox-demo" target="_blank" rel="noopener">Play the free demo</a></p>
+  </section>
 
-    <section id="about">
-        <div class="about">
-            <h2 class="section-title">About HGM Games</h2>
+  <section id="updates">
+    <h2>Update log</h2>
+    <ol class="log">
+      <li><time datetime="2026-12">December 2026</time><p>Work on VR support began.</p></li>
+      <li><time datetime="2026-12">December 2026</time><p>Warbound became Vilebox and changed from a military campaign to a pure sandbox.</p></li>
+    </ol>
+  </section>
 
-            <p>
-                HGM Games is an independent game development studio operated
-                by a solo developer. I create games driven by my own ideas,
-                interests, and creative vision.
-            </p>
+  <section id="about">
+    <h2>About HGM Games</h2>
+    <p>HGM Games is an independent studio run by a solo developer, making games from my own ideas, one project at a time.</p>
+  </section>
 
-            <p>
-                My goal is to develop original gaming experiences without
-                the limitations of a large studio. Every project is an
-                opportunity to experiment, improve, and bring something new
-                to life.
-            </p>
-
-            <p>
-                This website serves as the official home of my games,
-                development projects, and future releases.
-            </p>
-        </div>
-    </section>
-
-    <section id="games">
-        <h2 class="section-title">My Games</h2>
-
-        <div class="game">
-
-            <img
-                src="assets/warbound-banner.webp"
-                alt="Warbound 1 Game Banner"
-                class="game-banner"
-            >
-
-            <div class="game-info">
-
-                <span class="status">Demo Available</span>
-
-                <h3>Warbound 1</h3>
-
-                <p>
-                    Warbound 1 is an independent military action game
-                    featuring a series of combat missions, battlefield
-                    scenarios, and a developing campaign.
-                </p>
-
-                <p>
-                    This is the first entry in the Warbound series,
-                    built as a standalone project with a focus on
-                    straightforward gameplay and a classic military
-                    shooter atmosphere.
-                </p>
-
-                <a
-                    href="downloads/Warbound1-Demo.html"
-                    class="button"
-                    download
-                >
-                    Download HTML Demo
-                </a>
-
-                <p class="download-note">
-                    Download the standalone HTML demo. Open the downloaded
-                    file in a compatible web browser to play.
-                </p>
-
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="contact">
-        <h2 class="section-title">Contact</h2>
-
-        <p>
-            For questions, feedback, or inquiries regarding my games,
-            you can reach me through my official channels.
-        </p>
-
-        <a href="https://github.com/huntgt" class="button secondary" target="_blank" rel="noopener noreferrer">
-            Visit My GitHub
-        </a>
-    </section>
-
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Questions or feedback? Find me on GitHub.</p>
+    <a class="button ghost" href="https://github.com/huntgt" target="_blank" rel="noopener noreferrer">Visit my GitHub</a>
+  </section>
 </main>
-
-<footer>
-    <p><strong>HGM GAMES</strong></p>
-    <p>Independent Game Development</p>
-    <p>&copy; 2026 HGM Games. All rights reserved.</p>
-</footer>
-
+<footer>&copy; 2026 HGM Games. All rights reserved.</footer>
 </body>
 </html>
